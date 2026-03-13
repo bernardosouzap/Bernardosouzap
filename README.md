@@ -1,4 +1,23 @@
 ## Hi there 👋
+Bem-vindo!
+Meu nome é Bernardo, sou estudante do Colégio Politécnico da UFSM .
+
+🎓 Curso: Técnico em Informática para Internet
+📚 Atualmente no 1º semestre
+💻 Interessado em aprendizagem programação e desenvolvimento de sites.
+
+#Estou aprendendo#
+Lógica de Programação
+Algoritmos
+Fluxogramas
+Design de interface
+
+💻Linguagens que vou estudar
+C
+JavaScript
+
+💬Meta para esse curso
+Aprender a programar para construir novos horizontes e uma carreira em programação, criar sites, apps , jogos.
 
 <!--
 **bernardosouzap/Bernardosouzap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
